@@ -133,6 +133,4 @@ Se conserva el código académico recibido. Es un prototipo para demostración: 
 
 ## Origen y autoría
 
-Proyecto académico colaborativo del grupo 5, compartido por una de sus participantes para publicarlo en esta cuenta. Código original de referencia: [alesr21/Proyecto_grupo5](https://github.com/alesr21/Proyecto_grupo5). La documentación anterior mencionaba la rama `proyecto_grupo05`; esta publicación utiliza el código contenido en el ZIP `Proyecto_grupo5-main.zip` proporcionado por la participante.
-
-Esta copia conserva el código fuente y agrega documentación de instalación, datos de ejemplo consistentes, un Makefile y validación automatizada. No atribuye el trabajo grupal a una sola persona ni agrega una licencia que los autores no hayan elegido.
+Proyecto académico colaborativo del grupo 5.
